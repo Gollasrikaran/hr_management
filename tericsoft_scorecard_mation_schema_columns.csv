@@ -1,0 +1,67 @@
+public,form_questions,id,uuid
+public,form_questions,form_id,uuid
+public,form_questions,question_text,text
+public,form_questions,question_type,USER-DEFINED
+public,form_questions,is_required,boolean
+public,form_questions,order_number,integer
+public,form_questions,category_id,uuid
+public,form_questions,max_score,integer
+public,form_questions,score_weight,integer
+public,form_questions,created_at,timestamp with time zone
+public,form_questions,updated_at,timestamp with time zone
+public,form_submissions,id,uuid
+public,form_submissions,form_id,uuid
+public,form_submissions,user_id,text
+public,form_submissions,user_email,text
+public,form_submissions,employee_id,text
+public,form_submissions,employee_name,text
+public,form_submissions,department_id,text
+public,form_submissions,department_name,text
+public,form_submissions,status,text
+public,form_submissions,submitted_at,timestamp with time zone
+public,form_submissions,reviewed_at,timestamp with time zone
+public,form_submissions,reviewed_by,text
+public,form_submissions,total_score,integer
+public,form_submissions,max_possible_score,integer
+public,form_submissions,submission_month,text
+public,form_submissions,submission_year,text
+public,form_submissions,created_at,timestamp with time zone
+public,form_submissions,updated_at,timestamp with time zone
+public,form_submissions,filled_by_id,text
+public,form_submissions,filled_by_email,text
+public,form_submissions,filled_by_name,text
+public,form_submissions,filled_for_id,text
+public,form_submissions,filled_for_email,text
+public,form_submissions,filled_for_name,text
+public,form_submissions,next_due_date,date
+public,form_submissions,is_due,boolean
+public,question_options,id,uuid
+public,question_options,question_id,uuid
+public,question_options,option_text,text
+public,question_options,order_number,integer
+public,question_options,created_at,timestamp with time zone
+public,question_options,updated_at,timestamp with time zone
+public,score_forms,id,uuid
+public,score_forms,title,text
+public,score_forms,description,text
+public,score_forms,frequency,USER-DEFINED
+public,score_forms,audience,USER-DEFINED
+public,score_forms,status,USER-DEFINED
+public,score_forms,created_by,text
+public,score_forms,published_at,timestamp with time zone
+public,score_forms,created_at,timestamp with time zone
+public,score_forms,updated_at,timestamp with time zone
+public,score_forms,start_date,date
+public,score_forms,form_type,character varying
+public,score_forms,allocation_month,character varying
+public,score_forms,end_date,date
+public,score_forms,is_recurring,boolean
+public,submission_answers,id,uuid
+public,submission_answers,submission_id,uuid
+public,submission_answers,question_id,uuid
+public,submission_answers,answer_text,text
+public,submission_answers,score,integer
+public,submission_answers,max_score,integer
+public,submission_answers,comments,text
+public,submission_answers,created_at,timestamp with time zone
+public,submission_answers,updated_at,timestamp with time zone
